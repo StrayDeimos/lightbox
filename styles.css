@@ -31,3 +31,30 @@ img {
 .card {
   max-width: 220px;
 }
+
+.card .card-tag {
+  right: 12px;
+}
+
+.card:hover {
+  transition: all 800ms ease-in-out;
+}
+
+.card .card-title,
+.card .card-tag,
+.card:hover .card::before {
+  opacity: 1;
+  transition: all 800ms ease-in-out;
+}
+
+.card:before {
+  content: "";
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  background: #0f2630;
+  background: linear-gradient(
+    0deg,
+    rgb(32, 38, 40) 0% rgba(77, 72, 24, 0, 0.35) 100%
+  );
+}
