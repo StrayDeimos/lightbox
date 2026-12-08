@@ -88,7 +88,8 @@ img {
   background: #0f2630;
   background: linear-gradient(
     0deg,
-    rgb(32, 38, 40) 0% rgba(77, 72, 24, 0, 0.35) 100%
+    rgba(32, 38, 40, 0.778) 0%,
+   rgba(77, 72, 24, 0, 0.223) 100%
   );
   transition: all 450ms ease-in-out;
   backdrop-filter: blur(1px);
