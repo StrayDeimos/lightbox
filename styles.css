@@ -30,6 +30,26 @@ img {
 
 .card {
   max-width: 220px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card .card-title,
+.card .card-tag {
+  opacity: 0;
+  bottom: 0;
+  color: white;
+  position: absolute;
+  bottom: 12px;
+  color: white;
+  font-size: 10px;
+  font-weight: normal;
+  transition: all 450ms ease-in-out;
+}
+
+.card .card-title {
+  left: 12px;
 }
 
 .card .card-tag {
@@ -37,17 +57,30 @@ img {
 }
 
 .card:hover {
-  transition: all 800ms ease-in-out;
+  transition: all 450ms ease-in-out;
 }
 
-.card .card-title,
-.card .card-tag,
-.card:hover .card::before {
+.card img {
+  transition: all 250ms ease-in-out;
+}
+
+.card:hover img {
+  transform: scale(1.125);
+}
+
+.card:hover .card-title,
+.card:hover .card-tag {
   opacity: 1;
-  transition: all 800ms ease-in-out;
+  transition: all 450ms ease-in-out;
+  z-index: 3;
 }
 
-.card:before {
+.card:hover:before {
+  opacity: 1;
+  transition: all 450ms ease-in-out;
+}
+
+.card::before {
   content: "";
   position: absolute;
   opacity: 0;
@@ -57,4 +90,7 @@ img {
     0deg,
     rgb(32, 38, 40) 0% rgba(77, 72, 24, 0, 0.35) 100%
   );
+  transition: all 450ms ease-in-out;
+  backdrop-filter: blur(1px);
+  z-index: 1;
 }
