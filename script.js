@@ -15,3 +15,10 @@ const images = [
     tag: "singer",
   },
 ];
+
+document.querySelector(".filter-container").innerHTML = `
+    <article class="card">
+        <h2> Hello World </h2>
+    </article>
+
+`;
