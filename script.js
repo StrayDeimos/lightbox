@@ -1,8 +1,17 @@
 const images = [
   {
     src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8OW31fwYxa3ybJYD8L3-ISrDGTvjn9YqH7LCVHLAu0EkuezdwW2ev8Rp1&s=10",
+    title: "Legend",
+    tag: "singer",
+  },
+  {
+    src: "https://images.photowall.com/products/69485/elvis-presley-6.jpg?h=699&q=85",
+    title: "Cool picture",
+    tag: "singer",
+  },
+  {
+    src: "https://cdn.artphotolimited.com/images/5b9fc1ecac06024957be8806/1000x1000/elvis-presley.jpg",
+    title: "Elvis singing",
+    tag: "singer",
   },
 ];
-
-document.querySelector("img").src =
-  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8OW31fwYxa3ybJYD8L3-ISrDGTvjn9YqH7LCVHLAu0EkuezdwW2ev8Rp1&s=10";
