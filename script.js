@@ -29,3 +29,5 @@ document.querySelector(".filter-container").innerHTML = `
 
 
 `;
+
+images.forEach((image) => console.log(image.title));
