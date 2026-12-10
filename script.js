@@ -18,7 +18,14 @@ const images = [
 
 document.querySelector(".filter-container").innerHTML = `
     <article class="card">
-        <h2> Hello World </h2>
+    <img
+            src="${images[1].src}"
+            alt="some elvis presley"
+            />
+        <h3 class="card-title">${images[1].title}</h3>
+        <span class="card-tag">${images[1].tag}</span>
     </article>
+            
+
 
 `;
