@@ -30,4 +30,16 @@ document.querySelector(".filter-container").innerHTML = `
 
 `;
 
-images.forEach((image) => console.log(image.title));
+images.forEach((image) => {
+  document.querySelector(".filter-container").innerHTML += `
+    <article class="card">
+    <img
+            srcs="${image.src}"
+            alt="mr elvis"
+        />
+    ${image.title}
+        <h3 class="card-title">${images.title}</h3>
+        <span class="card-tag">${images.tag}</span>
+    </article>
+    `;
+});
